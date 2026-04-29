@@ -1,0 +1,16 @@
+
+        <input type="text" name="num" id="num" placeholder="Numero de carte">
+        <button onclick="createNum()">Generer votre numero de carte</button>
+    <button>SIGN</button>
+     
+<script>
+    //const num =document.getElementByid('num');
+    function getRandomNumber (min,max){
+        const UnitArray= new Unit32Array(1)
+        crypto.getRandomValues(UnitArray)
+        let getRandomNumber=UnitArray[0]
+        console.log (UnitArray);
+    }
+    getRandomNumber()
+   
+</script>

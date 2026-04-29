@@ -1,0 +1,76 @@
+*, *:before, *:after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background: url(pexels-quintin-gellar-313782.jpg)no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+form {
+    width: 400px;
+    background-color: rgba(202, 123, 19, 0.669);
+    position: absolute;
+    transform: translate(-50%,-50%);
+    top: 50%;
+    left: 50%;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255,255,255,0.1);
+    box-shadow: 0 0 40px rgba(8,7,16,0.6);
+    padding: 50px 35px;
+    padding-top: 50px;
+}
+form * {
+    font-family: 'Poppins',sans-serif;
+    color: #0a0808f2;
+    letter-spacing: 0.5px;
+    outline: none;
+    border: none;
+}
+h1 {
+    margin-bottom: 40px;
+    text-align: center;
+}
+p {
+    text-align: center;
+}
+input {
+    color: aliceblue;
+    display: block;
+    height: 50px;
+    width: 100%;
+    background-color: rgb(59, 59, 78);
+    border-radius: 3px;
+    padding: 0 10px;
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 300;
+    border-radius: 10px;
+}
+ .button {
+    background: rgb(28, 37, 72);
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+.button:hover {
+    background: rgb(46, 104, 184);
+}
+.textbas {
+    padding-top: 20px;
+}
+a {
+    cursor: pointer;
+    color: rgb(132, 0, 255);
+}
+a:hover {
+    color: rgb(238, 10, 197);
+}
+select {
+    width: 105;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 15px;
+}

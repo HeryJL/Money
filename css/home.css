@@ -1,0 +1,44 @@
+.head{
+    margin: auto;
+    display: block;
+    background: rgb(254, 246, 246);
+    padding: 2% 7% ;
+    border-radius: 15px;
+}
+a {
+    color: black;
+    text-decoration: none;
+}
+.info {
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+}
+.body {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.service{
+    margin: 10%;
+}
+.ico {
+    background: rgb(254, 246, 246);
+    padding: 10px;
+    fill: currentColor;
+    height:120px;
+    width: 120px;
+    border-radius: 15px;
+}
+.i{
+    color:orangered ;
+}
+.jir{
+    background: rgb(254, 246, 246);
+    padding: 10px;
+    fill: orangered;
+    height:120px;
+    width: 120px;
+    border-radius: 15px;
+}
